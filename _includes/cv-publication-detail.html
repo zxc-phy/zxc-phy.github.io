@@ -1,0 +1,12 @@
+{% for topic in site.data.cv_publications %}
+  {% for paper in topic.papers %}
+    {% if paper.id == include.id %}
+      <div class="cv-publications">
+        <p class="publication-authors">{{ paper.authors }}</p>
+        <p class="publication-venue">{{ paper.venue | escape }}{% if paper.note %} <strong class="publication-note">{{ paper.note | escape }}</strong>{% endif %}</p>
+        <p class="publication-legend"><sup>*</sup> Equal contribution; <sup>†</sup> Project Leader.</p>
+        {% include publication-links.html paper_url=paper.paper_url paper_label=paper.paper_label code_url=paper.code_url code_repo=paper.code_repo code_stars=paper.code_stars code_stars_as_of=paper.code_stars_as_of hf_url=paper.hf_url hf_label=paper.hf_label %}
+      </div>
+    {% endif %}
+  {% endfor %}
+{% endfor %}

@@ -1,0 +1,18 @@
+<div class="cv-publications">
+  <p class="publication-legend"><sup>*</sup> Equal contribution; <sup>†</sup> Project Leader.</p>
+  {% for topic in site.data.cv_publications %}
+    <section class="publication-topic" aria-labelledby="topic-{{ topic.name | slugify }}">
+      <h3 class="topic-heading" id="topic-{{ topic.name | slugify }}">{{ topic.name }}</h3>
+      <ul class="publication-list">
+        {% for paper in topic.papers %}
+          <li class="publication-entry" id="{{ paper.id }}">
+            <h4 class="publication-title">{% if paper.paper_url %}<a href="{{ paper.paper_url }}" target="_blank" rel="noopener noreferrer">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</h4>
+            {% if paper.authors != empty %}<p class="publication-authors">{{ paper.authors }}</p>{% endif %}
+            <p class="publication-venue">{{ paper.venue | escape }}{% if paper.note %} <strong class="publication-note">{{ paper.note | escape }}</strong>{% endif %}</p>
+            {% include publication-links.html paper_url=paper.paper_url paper_label=paper.paper_label code_url=paper.code_url code_repo=paper.code_repo code_stars=paper.code_stars code_stars_as_of=paper.code_stars_as_of hf_url=paper.hf_url hf_label=paper.hf_label %}
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endfor %}
+</div>

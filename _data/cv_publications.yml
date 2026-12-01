@@ -1,0 +1,164 @@
+[
+  {
+    "name": "Memory",
+    "papers": [
+      {
+        "id": "memt-1",
+        "title": "MemT-1.0: Towards Memory-Native Evolution",
+        "authors": "",
+        "venue": "Technical Report",
+        "note": "Core Contributor",
+        "paper_url": "https://arxiv.org/abs/2610.26825",
+        "paper_label": "arXiv"
+      },
+      {
+        "id": "metis",
+        "title": "Metis: Memory Foundation Model",
+        "authors": "Zeyu Zhang<sup>*</sup>, Ziliang Guo<sup>*</sup>, Yihang Sun<sup>*</sup>, <strong>Xichong Zhang<sup>*</sup></strong>, Xixuan Hao, Zehao Lin, Yang Zhang, Xiaoyan Zhao, Tong Shen, Bo Tang, Zhi-Qin John Xu, Junchi Yan, Haofen Wang, Xu Chen, Feiyu Xiong, Zhiyu Li, Tat-Seng Chua",
+        "venue": "Submitted to Nature Machine Intelligence",
+        "paper_url": "https://arxiv.org/abs/2607.26760",
+        "paper_label": "arXiv",
+        "hf_url": "https://huggingface.co/papers/date/2026-07-31",
+        "hf_label": "Hugging Face Daily Papers #1",
+        "code_url": "https://github.com/MemTensor/Metis",
+        "code_repo": "MemTensor/Metis",
+        "code_stars": 184,
+        "code_stars_as_of": "2026-12-01"
+      },
+      {
+        "id": "memops",
+        "title": "MemOps: Benchmarking Lifecycle Memory Operations in Long-Horizon Conversations",
+        "authors": "Xixuan Hao, Zeyu Zhang, Zehao Lin, Yihang Sun, Ziliang Guo, <strong>Xichong Zhang</strong>, Yuxuan Liang, Feiyu Xiong, Zhiyu Li",
+        "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+        "note": "CCF A",
+        "paper_url": "https://arxiv.org/abs/2607.12893",
+        "paper_label": "arXiv"
+      },
+      {
+        "id": "recall-before-glimpse",
+        "title": "Recall Before Glimpse: A Memory-based Device-Cloud Collaborative System for Online Video Understanding on Mobile Devices",
+        "authors": "Yihe Weng<sup>*</sup>, <strong>Xichong Zhang<sup>*†</sup></strong>, Yin Xu, He Sun, Luyao Gao, Mingjun Xiao",
+        "venue": "Submitted",
+        "note": "Project Leader"
+      },
+      {
+        "id": "promace",
+        "title": "ProMACE: Prospective Memory with Context Projection and State-Verified Tool-Call Reuse for Efficient Long-Horizon Agents",
+        "authors": "Chenye Han, <strong>Xichong Zhang</strong>, Jixiang Luo, Dell Zhang, Mengyue Wu, Bo Tang, Feiyu Xiong, Yi Yu, Zhiyu Li",
+        "venue": "Submitted"
+      }
+    ]
+  },
+  {
+    "name": "LLM Efficiency",
+    "papers": [
+      {
+        "id": "stable-gdn2",
+        "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+        "authors": "<strong>Xichong Zhang<sup>*</sup></strong>, Xixuan Hao<sup>*</sup>, Zhichen Liu<sup>*</sup>, Le Zhou<sup>*</sup>, Zeyu Zhang, Boyu Chen, Mingfei Lu, Zehao Lin, Bo Tang, Yonggang Zhang, Linyun Liu, Feiyu Xiong, Jianlin Su, Zhiyu Li",
+        "venue": "arXiv preprint, 2026",
+        "paper_url": "https://arxiv.org/abs/2611.34051",
+        "paper_label": "arXiv",
+        "hf_url": "https://huggingface.co/papers/date/2026-11-27",
+        "hf_label": "Hugging Face Daily Papers #1"
+      },
+      {
+        "id": "step-dllm",
+        "title": "Step-dLLM: Adaptive Step-aware Sparse Attention for Efficient Diffusion LLM Inference",
+        "authors": "Zhichen Zeng<sup>*</sup>, <strong>Xichong Zhang<sup>*</sup></strong>, Junpan Wu, Yifei Zuo, Chi-Chih Chang, Jiayi Wang, Maohua Nie, Ji Liu, Ang Li, Banghua Zhu",
+        "venue": "Advances in Neural Information Processing Systems (NeurIPS), 2026",
+        "note": "CCF A",
+        "paper_url": "https://arxiv.org/abs/2611.01320",
+        "paper_label": "arXiv"
+      },
+      {
+        "id": "hybridspec-cua",
+        "title": "HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation",
+        "authors": "Le Zhou<sup>*</sup>, <strong>Xichong Zhang<sup>*</sup></strong>, Zirui Tang, Linyun Liu, Zhiyu Li, Xuanhe Zhou, Fan Wu",
+        "venue": "Submitted",
+        "paper_url": "https://openreview.net/forum?id=v8ebaV8dU1",
+        "paper_label": "OpenReview"
+      },
+      {
+        "id": "cosine",
+        "title": "CoSine: Enhancing LLM Serving via Collaborative and Decoupled Speculative Inference",
+        "authors": "Luyao Gao, Jianchun Liu, <strong>Xichong Zhang</strong>, Yunming Liao, Guoju Gao",
+        "venue": "IEEE International Conference on Computer Communications (INFOCOM), 2026",
+        "note": "CCF A",
+        "paper_url": "https://arxiv.org/abs/2503.10325",
+        "paper_label": "arXiv"
+      }
+    ]
+  },
+  {
+    "name": "Edge Computing",
+    "papers": [
+      {
+        "id": "online-fl-uavs",
+        "title": "Online Federated Learning on Distributed Unknown Data Using UAVs",
+        "authors": "<strong>Xichong Zhang</strong>, Haotian Xu, Yin Xu, Mingjun Xiao, Jie Wu, Jinrui Zhou",
+        "venue": "IEEE International Conference on Data Engineering (ICDE), 2025",
+        "note": "CCF A",
+        "paper_url": "https://cis.temple.edu/~jiewu/research/publications/Publication_files/ICDE2024_Online_Federated_Learning_on_Distributed_Unknown_Data_Using_UAVs.pdf",
+        "paper_label": "Paper"
+      },
+      {
+        "id": "edge-caching",
+        "title": "Joint Mobile Edge Caching and Pricing: A Mean-Field Game Approach",
+        "authors": "Yin Xu, <strong>Xichong Zhang</strong>, Mingjun Xiao, Jie Wu, An Liu, Sheng Zhang",
+        "venue": "IEEE International Conference on Data Engineering (ICDE), 2024",
+        "note": "CCF A · First student author",
+        "paper_url": "https://cis.temple.edu/~wu/research/publications/Publication_files/ICDE2024_Xu.pdf",
+        "paper_label": "Paper"
+      },
+      {
+        "id": "collaborative-fl-uavs",
+        "title": "Collaborative Federated Learning on Distributed Data Using Multiple UAVs",
+        "authors": "<strong>Xichong Zhang</strong>, Jinrui Zhou, Yin Xu, Mingjun Xiao, Jie Wu",
+        "venue": "Submitted to IEEE/ACM Transactions on Networking (TON)",
+        "note": "CCF A"
+      },
+      {
+        "id": "aoi-aware-mcs",
+        "title": "AoI-Aware Mobile Crowdsensing in Non-stationary and Constrained Restless Event Environments",
+        "authors": "<strong>Xichong Zhang</strong>, Jinrui Zhou, Haotian Xu, He Sun, Yin Xu, Mingjun Xiao, Jie Wu",
+        "venue": "Submitted to IEEE Transactions on Mobile Computing (TMC)",
+        "note": "CCF A"
+      },
+      {
+        "id": "sfedpo",
+        "title": "SFedPO: Streaming Federated Learning with a Prediction Oracle under Temporal Shifts",
+        "authors": "Jinrui Zhou, Haotian Xu, <strong>Xichong Zhang</strong>, He Sun, Mingjun Xiao",
+        "venue": "International Conference on Machine Learning (ICML), 2026",
+        "note": "CCF A"
+      },
+      {
+        "id": "sfedkd",
+        "title": "SFedKD: Sequential Federated Learning with Discrepancy-Aware Multi-Teacher Knowledge Distillation",
+        "authors": "Haotian Xu, Jinrui Zhou, <strong>Xichong Zhang</strong>, Mingjun Xiao",
+        "venue": "Under Review",
+        "paper_url": "https://arxiv.org/abs/2507.08508",
+        "paper_label": "arXiv"
+      }
+    ]
+  },
+  {
+    "name": "AI4Sci",
+    "papers": [
+      {
+        "id": "hydrogel-rehab",
+        "title": "Multifunctional PVA/PNIPAM Conductive Hydrogel Sensors Enabled Human-Machine Interaction Intelligent Rehabilitation Training",
+        "authors": "Yanlong Zhao, <strong>Xichong Zhang</strong>, Yilin Hao, Yinghe Zhao, Peng Ding, Wei Zhai, Kun Dai, Guoqiang Zheng, Chuntai Liu, Changyu Shen",
+        "venue": "Advanced Composites and Hybrid Materials",
+        "note": "SCI Q1 · IF 21.8"
+      },
+      {
+        "id": "hydrogel-sustainable",
+        "title": "Eco-Friendly Multifunctional Hydrogel Sensors Enabled Sustainable and Accurate Human-Machine Interaction System",
+        "authors": "Yanlong Zhao, Rui Wu, Yilin Hao, Yi Zhao, <strong>Xichong Zhang</strong>, Hui Liu, Wei Zhai, Kun Dai, Caofeng Pan, Chuntai Liu, Changyu Shen",
+        "venue": "Advanced Materials",
+        "note": "SCI Q1 · IF 26.8"
+      }
+    ]
+  }
+]

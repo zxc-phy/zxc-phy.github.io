@@ -83,14 +83,15 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
-  agentic-system:
-    title: 'Agentic System'
-  efficient-llm-inference:
-    title: 'Efficient LLM Inference'
+  memory:
+    title: 'Memory'
+  llm-efficiency:
+    title: 'LLM Efficiency'
   edge-computing:
     title: 'Edge Computing'
   ai4sci:
-    title: 'AI for Science'
+    title: 'AI4Sci'
+
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews

@@ -102,26 +102,76 @@ h1:before, .anchor:before {
 
 .publication-links {
     display: inline-flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 0.45em;
-    margin-left: 0.35em;
+    gap: 0.45em 1em;
+    max-width: 100%;
     vertical-align: middle;
-    white-space: nowrap;
 }
 
 .publication-link {
     display: inline-flex;
     align-items: center;
-    line-height: 1;
+    gap: 0.3em;
+    line-height: 1.4;
+    max-width: 100%;
     text-decoration: none;
 
     &:hover {
-        text-decoration: none;
+        text-decoration: underline;
     }
 
     > i,
     .publication-link__hf-icon {
         font-size: 1.2em;
+    }
+}
+
+.cv-publications {
+    .publication-legend {
+        font-size: 0.8em;
+    }
+
+    .publication-list {
+        list-style: none;
+        padding-left: 0;
+        margin-bottom: 1.5em;
+    }
+
+    .publication-entry {
+        margin-bottom: 1.3em;
+        overflow-wrap: break-word;
+    }
+
+    .publication-title {
+        margin: 0 0 0.3em;
+        font-size: 1em;
+        line-height: 1.45;
+        font-weight: 700;
+
+        a {
+            color: inherit;
+            text-decoration: none;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+
+    .publication-authors,
+    .publication-venue {
+        margin: 0 0 0.35em;
+        font-size: 0.8em;
+        line-height: 1.6;
+    }
+
+    .publication-note {
+        margin-left: 0.35em;
+    }
+
+    .publication-links {
+        font-size: 0.8em;
     }
 }
 
