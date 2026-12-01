@@ -75,9 +75,7 @@
         "id": "hybridspec-cua",
         "title": "HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation",
         "authors": "Le Zhou<sup>*</sup>, <strong>Xichong Zhang<sup>*</sup></strong>, Zirui Tang, Linyun Liu, Zhiyu Li, Xuanhe Zhou, Fan Wu",
-        "venue": "Submitted",
-        "paper_url": "https://openreview.net/forum?id=v8ebaV8dU1",
-        "paper_label": "OpenReview"
+        "venue": "Submitted"
       },
       {
         "id": "cosine",
