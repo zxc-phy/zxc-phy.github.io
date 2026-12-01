@@ -9,7 +9,13 @@
         "venue": "Technical Report",
         "note": "Core Contributor",
         "paper_url": "https://arxiv.org/abs/2610.26825",
-        "paper_label": "arXiv"
+        "paper_label": "arXiv",
+        "hf_url": "https://huggingface.co/collections/MemTensor/memt-1",
+        "hf_label": "Hugging Face · 154,698 total downloads",
+        "code_url": "https://github.com/MemTensor/MemT-1.0",
+        "code_repo": "MemTensor/MemT-1.0",
+        "code_stars": 648,
+        "code_stars_as_of": "2026-12-01"
       },
       {
         "id": "metis",
@@ -40,12 +46,6 @@
         "authors": "Yihe Weng<sup>*</sup>, <strong>Xichong Zhang<sup>*†</sup></strong>, Yin Xu, He Sun, Luyao Gao, Mingjun Xiao",
         "venue": "Submitted",
         "note": "Project Leader"
-      },
-      {
-        "id": "promace",
-        "title": "ProMACE: Prospective Memory with Context Projection and State-Verified Tool-Call Reuse for Efficient Long-Horizon Agents",
-        "authors": "Chenye Han, <strong>Xichong Zhang</strong>, Jixiang Luo, Dell Zhang, Mengyue Wu, Bo Tang, Feiyu Xiong, Yi Yu, Zhiyu Li",
-        "venue": "Submitted"
       }
     ]
   },
