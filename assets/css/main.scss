@@ -104,26 +104,83 @@ h1:before, .anchor:before {
     display: inline-flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.45em 1em;
+    gap: 0.4rem;
     max-width: 100%;
     vertical-align: middle;
 }
 
-.publication-link {
+.page__content a.publication-link {
     display: inline-flex;
     align-items: center;
-    gap: 0.3em;
+    gap: 0.4em;
+    padding: 0.25em 0.65em;
+    border: 1px solid var(--global-border-color);
+    border-radius: 6px;
+    background: rgba(122, 130, 136, 0.045);
+    color: var(--global-text-color);
+    font-size: 0.94em;
+    font-weight: 500;
     line-height: 1.4;
     max-width: 100%;
     text-decoration: none;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
 
-    &:hover {
-        text-decoration: underline;
+    &:visited {
+        color: var(--global-text-color);
     }
 
-    > i,
-    .publication-link__hf-icon {
-        font-size: 1.2em;
+    &:hover,
+    &:focus-visible {
+        border-color: var(--global-text-color);
+        background: rgba(122, 130, 136, 0.12);
+        text-decoration: none;
+    }
+
+    &:focus-visible {
+        outline: 2px solid var(--global-text-color);
+        outline-offset: 2px;
+    }
+}
+
+.publication-icon {
+    display: block;
+    flex: 0 0 auto;
+    width: 14px;
+    height: 14px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.publication-link__count {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25em;
+    margin-left: 0.1em;
+    padding-left: 0.5em;
+    border-left: 1px solid var(--global-border-color);
+    font-variant-numeric: tabular-nums;
+}
+
+.publication-icon--star {
+    width: 12px;
+    height: 12px;
+}
+
+html[data-theme="dark"] .page__content a.publication-link {
+    border-color: rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.045);
+
+    &:hover,
+    &:focus-visible {
+        border-color: rgba(255, 255, 255, 0.55);
+        background: rgba(255, 255, 255, 0.1);
+    }
+
+    .publication-link__count {
+        border-color: rgba(255, 255, 255, 0.2);
     }
 }
 
@@ -173,21 +230,4 @@ h1:before, .anchor:before {
     .publication-links {
         font-size: 0.8em;
     }
-}
-
-.publication-link--paper {
-    color: #b31b1b;
-}
-
-.publication-link--code {
-    gap: 0.2em;
-}
-
-.publication-link__stars {
-    width: auto;
-    height: 18px;
-    margin: 0;
-    border: 0;
-    box-shadow: none;
-    vertical-align: middle;
 }
