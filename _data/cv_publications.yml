@@ -45,7 +45,9 @@
         "title": "Recall Before Glimpse: A Memory-based Device-Cloud Collaborative System for Online Video Understanding on Mobile Devices",
         "authors": "Yihe Weng<sup>*</sup>, <strong>Xichong Zhang<sup>*†</sup></strong>, Yin Xu, He Sun, Luyao Gao, Mingjun Xiao",
         "venue": "Submitted",
-        "note": "Project Leader"
+        "note": "Project Leader",
+        "paper_url": "https://arxiv.org/abs/2612.01295",
+        "paper_label": "arXiv"
       }
     ]
   },
@@ -75,7 +77,9 @@
         "id": "hybridspec-cua",
         "title": "HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation",
         "authors": "Le Zhou<sup>*</sup>, <strong>Xichong Zhang<sup>*</sup></strong>, Zirui Tang, Linyun Liu, Zhiyu Li, Xuanhe Zhou, Fan Wu",
-        "venue": "Submitted"
+        "venue": "Submitted",
+        "paper_url": "https://arxiv.org/abs/2612.00870",
+        "paper_label": "arXiv"
       },
       {
         "id": "cosine",
