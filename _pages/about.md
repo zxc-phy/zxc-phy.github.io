@@ -13,6 +13,8 @@ My research interests are broad. My previous work focused on **LLM efficiency**,
 
 **Richard Feynman is my intellectual hero.** I admire his curiosity and his joy in figuring things out. I share that curiosity and have a deep interest in many subjects, within and beyond my research. I always enjoy exchanging ideas, so feel free to reach out at **[yyu18@mail.ustc.edu.cn](mailto:yyu18@mail.ustc.edu.cn)**.
 
+## Project
+
 {% include frontiervideo-spotlight.html %}
 
 ---
