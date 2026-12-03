@@ -1,13 +1,17 @@
 {% if include.paper_url or include.code_url or include.hf_url %}
 <span class="publication-links" aria-label="Publication resources">
   {% if include.paper_url %}
-    <a class="publication-link publication-link--paper" href="{{ include.paper_url }}" target="_blank" rel="noopener noreferrer">
-      <svg class="publication-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg>
+    <a class="publication-link publication-link--paper{% if include.paper_url contains 'arxiv.org/' %} publication-link--arxiv{% endif %}" href="{{ include.paper_url }}" target="_blank" rel="noopener noreferrer">
+      {% if include.paper_url contains 'arxiv.org/' %}
+        <i class="ai ai-arxiv publication-icon publication-icon--brand" aria-hidden="true"></i>
+      {% else %}
+        <svg class="publication-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg>
+      {% endif %}
       <span>{{ include.paper_label | default: "arXiv" }}</span>
     </a>
   {% endif %}
   {% if include.hf_url %}
-    <a class="publication-link publication-link--hf" href="{{ include.hf_url }}" target="_blank" rel="noopener noreferrer"{% if include.hf_url contains '/collections/' %} title="Hugging Face models · cumulative downloads across Nano, Flash and Pro"{% endif %}>
+    <a class="publication-link publication-link--hf{% if include.hf_url contains '/collections/' %} publication-link--download{% else %} publication-link--award{% endif %}" href="{{ include.hf_url }}" target="_blank" rel="noopener noreferrer"{% if include.hf_url contains '/collections/' %} title="Hugging Face models · cumulative downloads across Nano, Flash and Pro"{% endif %}>
       {% if include.hf_url contains '/collections/' %}
         <svg class="publication-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
       {% else %}
@@ -18,7 +22,7 @@
   {% endif %}
   {% if include.code_url %}
     <a class="publication-link publication-link--code" href="{{ include.code_url }}" target="_blank" rel="noopener noreferrer"{% if include.code_stars_as_of %} title="GitHub stars as of {{ include.code_stars_as_of }}"{% endif %}>
-      <svg class="publication-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 19c-4.3 1.3-4.3-2.5-6-3m12 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 19 4.77 5.07 5.07 0 0 0 18.91 1S17.73.65 15 2.48a13.38 13.38 0 0 0-7 0C5.27.65 4.09 1 4.09 1A5.07 5.07 0 0 0 4 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 8 18.13V22"/></svg>
+      <i class="fab fa-github publication-icon publication-icon--brand" aria-hidden="true"></i>
       <span>GitHub</span>
       {% if include.code_stars %}<span class="publication-link__count"><svg class="publication-icon publication-icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.78 5.63 6.22.91-4.5 4.39 1.06 6.2L12 17.2l-5.56 2.93 1.06-6.2L3 9.54l6.22-.91Z"/></svg>{{ include.code_stars }}<span class="sr-only"> stars</span></span>{% endif %}
     </a>
