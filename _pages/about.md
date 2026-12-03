@@ -7,13 +7,13 @@ redirect_from:
   - /about.html
 ---
 
-{% include frontiervideo-spotlight.html %}
-
 I am an incoming Ph.D. student in Computer Science at the [University of Waterloo](https://uwaterloo.ca/), advised by [Prof. Khuzaima Daudjee](https://cs.uwaterloo.ca/~kdaudjee/) and [Asst. Prof. Hong Zhang](https://hongzhangblaze.github.io/). I received my M.Eng. in Computer Science and B.S. in Physics from the [University of Science and Technology of China](https://en.ustc.edu.cn/), where I was fortunate to be advised by Prof. Mingjun Xiao and Asst. Prof. Yin Xu. I have also had the pleasure of working with [Asst. Prof. Banghua Zhu](https://banghua.me/) and [Prof. Jie Wu](https://cis.temple.edu/~wu/).
 
 My research interests are broad. My previous work focused on **LLM efficiency**, spanning model architectures, algorithms, and agent applications. I am now particularly interested in **Recursive Self-Improvement (RSI)**: how AI systems can learn from experience, improve their own capabilities, and use those improvements to learn further.
 
 **Richard Feynman is my intellectual hero.** I admire his curiosity and his joy in figuring things out. I share that curiosity and have a deep interest in many subjects, within and beyond my research. I always enjoy exchanging ideas, so feel free to reach out at **[yyu18@mail.ustc.edu.cn](mailto:yyu18@mail.ustc.edu.cn)**.
+
+{% include frontiervideo-spotlight.html %}
 
 ---
 
