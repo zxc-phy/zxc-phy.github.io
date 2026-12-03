@@ -21,6 +21,11 @@ My research interests are broad. My previous work focused on **LLM efficiency**,
 
 {% include cv-publications.html %}
 
+## Open-source Contributions
+
+**[FrontierVideo](https://frontiervideo.github.io/)** · Contributor<br>
+A benchmark for evaluating coding agents on professional video production. [GitHub](https://github.com/FrontierVideo/FrontierVideo)
+
 ## 🎖 Honors and Awards
 {: #-honors-and-awards}
 
