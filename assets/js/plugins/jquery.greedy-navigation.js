@@ -55,8 +55,9 @@ function updateNav() {
     }
   }
 
-  // Keep counter updated
+  // Keep the counter and accessible state in sync.
   $btn.attr("count", breaks.length);
+  $btn.attr("aria-expanded", !$hlinks.hasClass("hidden"));
 
   // update masthead height and the body/sidebar top padding
   var mastheadHeight = $('.masthead').height();
@@ -81,6 +82,20 @@ screen.orientation.addEventListener("change", function () {
 $btn.on('click', function () {
   $hlinks.toggleClass('hidden');
   $(this).toggleClass('close');
+  $(this).attr('aria-expanded', !$hlinks.hasClass('hidden'));
+});
+
+// Same-page section links do not reload the page, so close the menu explicitly.
+$hlinks.on('click', 'a', function () {
+  $hlinks.addClass('hidden');
+  $btn.removeClass('close').attr('aria-expanded', 'false');
+});
+
+$nav.on('keydown', function (event) {
+  if (event.key === 'Escape' && !$hlinks.hasClass('hidden')) {
+    $hlinks.addClass('hidden');
+    $btn.removeClass('close').attr('aria-expanded', 'false').trigger('focus');
+  }
 });
 
 updateNav();
