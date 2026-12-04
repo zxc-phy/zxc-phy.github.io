@@ -12,7 +12,7 @@ site_theme               : "default" # Currently available options are "default"
 title                    : "Xichong-Zhang"
 title_separator          : "-"
 name                     : &name "Xichong Zhang (张习冲)"
-description              : &description "Xichong Zhang's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Xichong Zhang (张习冲), incoming Ph.D. student at the University of Waterloo. Research in LLM efficiency, memory, agents, and Recursive Self-Improvement (RSI)."   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://zxc-phy.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -132,7 +132,7 @@ atom_feed:
 
 
 # SEO Related
-google_site_verification :
+google_site_verification : "RE4Y-_krW3ePtgDhMa6HkPORBzyx4SqE9sMtDLcPWks"
 bing_site_verification   :
 alexa_site_verification  :
 yandex_site_verification :
@@ -145,14 +145,19 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Social media default site image
+og_image                 : "profile.jpg" # Social media default site image
 og_description           :  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type                   : Person
+  name                   : "Xichong Zhang"
+  alternate_name         : "张习冲"
+  links:
+    - "https://github.com/zxc-phy"
+    - "https://dblp.org/pid/381/6175.html"
+    - "https://ieeexplore.ieee.org/author/938778205545411"
+    - "https://www.linkedin.com/in/xichong-zhang-72526a278/"
 
 
 # Analytics
@@ -293,6 +298,87 @@ defaults:
       author_profile: true
       share: true
 
+  # Template demos and legacy pages remain accessible, but are not search results.
+  - scope:
+      path: "_posts"
+    values: &unlisted_page
+      sitemap: false
+      robots: "noindex, follow"
+  - scope:
+      path: "_talks"
+    values: *unlisted_page
+  - scope:
+      path: "_portfolio"
+    values: *unlisted_page
+  - scope:
+      path: "_pages/archive-layout-with-content.md"
+    values: *unlisted_page
+  - scope:
+      path: "_pages/category-archive.html"
+    values: *unlisted_page
+  - scope:
+      path: "_pages/collection-archive.html"
+    values: *unlisted_page
+  - scope:
+      path: "_pages/cv.md"
+    values: *unlisted_page
+  - scope:
+      path: "_pages/cv-json.md"
+    values: *unlisted_page
+  - scope:
+      path: "_pages/markdown.md"
+    values: *unlisted_page
+  - scope:
+      path: "_pages/non-menu-page.md"
+    values: *unlisted_page
+  - scope:
+      path: "_pages/sitemap.md"
+    values: *unlisted_page
+  - scope:
+      path: "_pages/page-archive.html"
+    values: *unlisted_page
+  - scope:
+      path: "_pages/portfolio.html"
+    values: *unlisted_page
+  - scope:
+      path: "_pages/tag-archive.html"
+    values: *unlisted_page
+  - scope:
+      path: "_pages/talkmap.html"
+    values: *unlisted_page
+  - scope:
+      path: "_pages/talks.html"
+    values: *unlisted_page
+  - scope:
+      path: "_pages/terms.md"
+    values: *unlisted_page
+  - scope:
+      path: "_pages/year-archive.html"
+    values: *unlisted_page
+  - scope:
+      path: "markdown_generator"
+    values: *unlisted_page
+  - scope:
+      path: "talkmap"
+    values: *unlisted_page
+  - scope:
+      path: "files/paper1.pdf"
+    values: *unlisted_page
+  - scope:
+      path: "files/paper2.pdf"
+    values: *unlisted_page
+  - scope:
+      path: "files/paper3.pdf"
+    values: *unlisted_page
+  - scope:
+      path: "files/slides1.pdf"
+    values: *unlisted_page
+  - scope:
+      path: "files/slides2.pdf"
+    values: *unlisted_page
+  - scope:
+      path: "files/slides3.pdf"
+    values: *unlisted_page
 
 # Sass/SCSS
 sass:
