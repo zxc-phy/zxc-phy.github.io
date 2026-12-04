@@ -162,7 +162,10 @@ social:
 
 # Analytics
 analytics:
-  provider               :  "false" # false (default), "google", "google-universal", "google-analytics-4", "custom"
+  provider               :  "custom" # false (default), "google", "google-universal", "google-analytics-4", "custom"
+  umami:
+    website_id           : "921dfdf7-3699-435c-9547-27d7f219b96e"
+    domains              : "zxc-phy.github.io"
   google:
     tracking_id          :
 
