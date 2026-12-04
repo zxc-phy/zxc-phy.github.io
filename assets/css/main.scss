@@ -294,3 +294,23 @@ html[data-theme="dark"] .page__content .frontiervideo-spotlight {
     .frontiervideo-spotlight__role { color: #b2c4bf; }
     .frontiervideo-spotlight__description a { color: #a5d0c4; }
 }
+
+/* Keep section headings visible below the fixed navigation. */
+#main,
+.page__content h2[id] {
+  scroll-margin-top: 5rem;
+}
+
+.greedy-nav .hidden-links {
+  background: var(--global-bg-color);
+
+  &:after {
+    border-color: var(--global-bg-color) transparent;
+  }
+}
+
+.greedy-nav a:focus-visible,
+.greedy-nav button:focus-visible {
+  outline: 2px solid var(--global-link-color);
+  outline-offset: 3px;
+}
