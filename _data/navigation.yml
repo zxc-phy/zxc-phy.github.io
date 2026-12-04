@@ -1,3 +1,13 @@
 # Navigation bar — single-page site, all content on the homepage.
 
 main:
+  - title: "About"
+    url: "/#main"
+  - title: "Project"
+    url: "/#project"
+  - title: "Publications"
+    url: "/#publications"
+  - title: "Honors"
+    url: "/#-honors-and-awards"
+  - title: "Education"
+    url: "/#-educations"
